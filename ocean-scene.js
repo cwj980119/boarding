@@ -6,6 +6,7 @@ function createBadaOcean(stage, names) {
   const captionOperation = caption.querySelector('.ocean-operation');
   const context = canvas.getContext('2d');
   if (!context) return null;
+  const drawLife = createBadaOceanLife(context);
 
   const worldWidth = Number(image.getAttribute('width'));
   const worldHeight = Number(image.getAttribute('height'));
@@ -133,7 +134,11 @@ function createBadaOcean(stage, names) {
     const focusY = height * (width < 500 ? .44 : .47);
     const x = clamp(focusX - aheadX * scale, width - worldWidth * scale, 0);
     const y = clamp(focusY - aheadY * scale, height - worldHeight * scale, 0);
-    camera = { x, y, scale, top: -y / scale, bottom: (height - y) / scale };
+    camera = {
+      x, y, scale,
+      left: -x / scale, right: (width - x) / scale,
+      top: -y / scale, bottom: (height - y) / scale,
+    };
     image.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0) scale(' + scale.toFixed(5) + ')';
     positionCaption(position);
     lastPosition = position;
@@ -310,6 +315,7 @@ function createBadaOcean(stage, names) {
     context.lineCap = 'round';
     context.lineJoin = 'round';
     drawSnow(time);
+    drawLife(time, camera);
     line(mainCurrent, '#72daf735', 1.05);
     trace(mainCurrent, time * .087, 18, '#b2f7ff9a');
     effects.forEach((draw, index) => {
