@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062B59">
+  <meta name="description" content="질문에서 실험까지. 배터리 연구를 하나의 흐름으로 연결하는 삼성SDI BADA를 소개합니다.">
+  <title>BADA — Battery AI, Data &amp; Analytics</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="hero-wave.js"></script>
+  <script defer src="ocean-scene.js"></script>
+  <script defer src="research-flow.js"></script>
+</head>
+<body class="bada-preview">
+  <main class="bada-onboarding" id="main">
+    <section class="hero" id="intro" aria-labelledby="intro-title">
+      <img class="hero-image" src="assets/ocean.webp" alt="" fetchpriority="high" width="1536" height="1024">
+      <canvas class="hero-wave" aria-hidden="true"></canvas>
+      <div class="hero-shade"></div>
+      <div class="shell hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow"><span aria-hidden="true"></span>BATTERY AI, DATA &amp; ANALYTICS</p>
+          <h1 id="intro-title">배터리 연구의<br><em>새로운 흐름.</em></h1>
+          <p class="hero-description">BADA는 질문, 연구 데이터, 시각화, 시뮬레이션을 연결하는 삼성SDI의 데이터 중심 AI 통합 연구개발 플랫폼입니다.</p>
+          <a class="hero-link" href="#workflow">BADA 기능 살펴보기</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="flow-title">
+      <div class="shell flow-layout">
+        <div class="flow-intro">
+          <p class="eyebrow"><span aria-hidden="true"></span>BADA WORKFLOW</p>
+          <h2 id="flow-title">하나의 바다,<br>이어지는 연구.</h2>
+          <p>수면 아래로 잠수해, 한 바다의 서로 다른 지점에 자리한 BADA의 네 가지 연구 기능을 만나보세요.</p>
+        </div>
+
+        <div class="flow-stage">
+          <div class="flow-visual" aria-hidden="true">
+            <img class="ocean-image" src="assets/ocean-landmarks-detailed.webp" alt="" width="1024" height="1536" decoding="async">
+            <canvas class="ocean-canvas" width="720" height="850"></canvas>
+            <div class="ocean-discovery">
+              <span class="ocean-leader"></span>
+              <span class="ocean-caption"><span class="ocean-name"></span><span class="ocean-operation"></span></span>
+            </div>
+          </div>
+          <nav class="flow-jumps" aria-label="기능 설명 바로가기">
+            <a href="#feature-ai"><span aria-hidden="true"></span>BADA AI</a>
+            <a href="#feature-data"><span aria-hidden="true"></span>데이터셋</a>
+            <a href="#feature-view"><span aria-hidden="true"></span>BADA View</a>
+            <a href="#feature-simulator"><span aria-hidden="true"></span>시뮬레이터</a>
+          </nav>
+        </div>
+
+        <div class="flow-chapters">
+          <article class="flow-chapter" id="feature-ai" aria-labelledby="ai-title" tabindex="-1">
+            <div>
+              <p class="chapter-label">BADA AI</p>
+              <h3 id="ai-title">질문이 방향을<br class="wide-break"> 찾는 곳.</h3>
+              <p>LLM과 대화하며 막연한 아이디어를 구체적인 연구 질문으로 정리합니다. 필요한 근거와 다음에 찾아볼 데이터를 확인합니다.</p>
+            </div>
+          </article>
+          <article class="flow-chapter" id="feature-data" aria-labelledby="dataset-title" tabindex="-1">
+            <div>
+              <p class="chapter-label">데이터셋</p>
+              <h3 id="dataset-title">연구가 층층이<br class="wide-break"> 쌓이는 곳.</h3>
+              <p>실험과 측정으로 축적한 데이터를 탐색하고, 연구에 필요한 기록과 측정 조건을 함께 살펴봅니다.</p>
+            </div>
+          </article>
+          <article class="flow-chapter" id="feature-view" aria-labelledby="view-title" tabindex="-1">
+            <div>
+              <p class="chapter-label">BADA View</p>
+              <h3 id="view-title">데이터 속 흐름이<br class="wide-break"> 드러나는 곳.</h3>
+              <p>흩어져 보이던 연구 결과를 시각화해 변화의 흐름과 데이터 사이의 관계를 읽습니다.</p>
+            </div>
+          </article>
+          <article class="flow-chapter" id="feature-simulator" aria-labelledby="sim-title" tabindex="-1">
+            <div>
+              <p class="chapter-label">시뮬레이터</p>
+              <h3 id="sim-title">다음 실험을<br class="wide-break"> 가늠하는 곳.</h3>
+              <p>연구 조건에 따라 어떤 결과가 나올지 미리 살펴보고, 다음 실험에서 확인할 가설을 정리합니다.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
